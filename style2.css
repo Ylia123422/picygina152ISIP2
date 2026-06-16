@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f8ff;
+    color: #333;
+}
+header {
+    padding: 20px;
+    background: white;
+}
+.logo {
+    width: 80px;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+}
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.card {
+    padding: 15px;
+    margin: 10px;
+    background: white;
+    border-radius: 5px;
+}
+img {
+    width: 10%;
+    border-radius: 5px;
+}
+.btn {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+    text-align: center;
+    margin-top: 30px;
+}
+.pagination a {
+    margin: 0 5px;
+    padding: 5px 10px;
+    background: gray;
+    color: white;
+    border-radius: 3px;
+}

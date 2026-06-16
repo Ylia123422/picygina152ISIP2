@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0f8ff;
+    color: black;
+}
+
+header {
+    padding: 20px;
+    background: white;
+}
+.logo {
+    width: 80px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 0 10px;
+}
+.main {
+    width: 80%;
+    margin: 20px auto;
+}
+.left, .center, .right {
+    width: 30%;
+    margin: 10px;
+}
+img {
+    width: 10%;
+    border-radius: 10px;
+}
+.center-text {
+    font-size: 16px;
+    color: #444;
+}
